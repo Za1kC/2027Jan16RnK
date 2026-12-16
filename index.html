@@ -346,7 +346,7 @@ try {
                 let headers = rows[0];
                 headers.forEach((h, idx) => {
                     let cleanH = h.replace(/["\r\ufeff]/g, '').trim().toLowerCase();
-                    if (cleanH.includes('id') || cleanH.includes('編號')) idIndex = idx;
+                    if (cleanH === 'id' || cleanH === '編號' || cleanH.includes('編號')) idIndex = idx;
                     if (cleanH.includes('table') || cleanH.includes('枱') || cleanH.includes('台')) tableIndex = idx;
                     if (cleanH.includes('name') || cleanH.includes('姓名') || cleanH.includes('名字')) nameIndex = idx;
                 });
